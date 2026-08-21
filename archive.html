@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Legacy Client Proofing Archive | Kessler Photo & Copy</title>
+  <link rel="icon" href="assets/camera-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/main.css"><link rel="stylesheet" href="css/archive.css">
+</head>
+<body class="archive-body">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <main id="main" class="login-window">
+    <header class="archive-brand"><img src="assets/logo.svg" alt="Kessler Photo and Copy"><div><h1>Legacy Client Proofing Archive</h1><p>Archive Services 3.1</p></div></header>
+    <div class="system-notice"><b>Archive Notice</b><p>This archive is provided for orders placed before January 2014. Some records may contain incomplete or duplicated information following the 2013 system migration.</p></div>
+    <form id="archive-login" class="legacy-form" novalidate>
+      <fieldset><legend>Locate an archived order</legend>
+        <label for="order-number">Order Number</label><input id="order-number" name="orderNumber" inputmode="numeric" autocomplete="off" required>
+        <label for="surname">Client Surname</label><input id="surname" name="surname" autocomplete="family-name" required>
+        <label for="client-pin">Client PIN</label><input id="client-pin" name="pin" inputmode="numeric" maxlength="4" autocomplete="off" required>
+        <button class="bevel-button" type="submit">Open Archived Order</button>
+      </fieldset>
+      <div id="login-message" class="form-message" role="alert" aria-live="polite"></div>
+    </form>
+    <p class="login-help">Your order number and PIN appear on the original customer receipt. Account recovery is not available through this system.</p>
+    <p><a href="index.html">← Return to Main Site</a></p>
+  </main>
+  <script src="js/mission-config.js"></script><script src="js/site.js?v=2"></script><script src="js/archive.js"></script>
+</body>
+</html>

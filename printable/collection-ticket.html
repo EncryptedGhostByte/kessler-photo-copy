@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Collection Transfer Ticket</title>
+  <link rel="icon" href="../assets/camera-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/print.css">
+</head>
+<body class="print-page">
+  <main class="paper-ticket" id="print-ticket">
+    <header><b>KESSLER PHOTO &amp; COPY</b><span>ARCHIVE TRANSFER WORK ORDER</span></header>
+    <h1>COLLECTION TRANSFER AUTHORIZED</h1><dl id="ticket-fields"></dl>
+    <p><b>Package Description:</b> <span data-config="packageDescription"></span></p>
+    <div class="phrase">Collection phrase: “<span data-config="pickupPhrase"></span>”</div>
+    <p class="migrated">Current client: HOLLOWAY, GRACE<br>Previous client reference: <span data-config="originalClientReference"></span></p>
+    <p class="ticket-warning">DO NOT RELEASE THE ENVELOPE TO ANY PERSON CLAIMING TO BE THE CLIENT. RETURN ALL ORIGINALS DIRECTLY TO THE ACCOUNT HOLDER.</p>
+    <footer>Ticket serial: <span data-ticket-serial></span></footer>
+  </main>
+  <p class="print-controls"><button type="button" data-print-page>Print / Save Ticket</button> <a href="../order.html">Return to Order</a></p>
+  <script src="../js/mission-config.js"></script><script src="../js/site.js?v=2"></script><script src="../js/operator.js?v=2"></script>
+</body>
+</html>

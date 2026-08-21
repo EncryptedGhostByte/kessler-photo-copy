@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Archived Order | Kessler Photo & Copy</title>
+  <link rel="icon" href="assets/camera-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/main.css"><link rel="stylesheet" href="css/archive.css"><link rel="stylesheet" href="css/print.css" media="print">
+</head>
+<body class="archive-body order-page">
+  <a class="skip-link" href="#order-main">Skip to order</a>
+  <div class="archive-shell">
+    <header class="archive-toolbar"><img src="assets/logo.svg" alt="Kessler Photo and Copy"><div><b>Legacy Client Proofing Archive</b><small>Authenticated customer record</small></div><a href="archive.html" id="sign-out">Close Order</a></header>
+    <main id="order-main">
+      <section class="order-heading">
+        <div><p class="record-label">CUSTOMER RECORD / RETAINED ORIGINALS</p><h1>Archived Order <span data-config="orderNumber">771042</span></h1><p>Client: <b data-config="clientName">Grace Holloway</b> · Original intake date: <span data-config="originalOrderDate">March 15, 2011</span></p></div>
+        <span class="status-chip amber">LEGACY RETRIEVAL PENDING</span>
+      </section>
+      <dl class="order-meta"><div><dt>Service</dt><dd data-config="service">Identification Portrait Set / Retained Originals</dd></div><div><dt>Original location</dt><dd data-config="originalLocation">Kessler Photo & Copy — Strawberry</dd></div><div><dt>Last archive access</dt><dd><span data-current-date></span>, <span data-config="currentAccessTime">2:13 a.m.</span></dd></div><div><dt>Requesting party</dt><dd data-config="currentRequester">S. Vale</dd></div></dl>
+      <div class="warning-banner">A third-party retrieval request has been submitted for the original negatives and associated paper record. Final collection branch confirmation is required.</div>
+      <div class="tab-strip" role="tablist" aria-label="Order sections">
+        <button role="tab" aria-selected="true" aria-controls="summary-panel" id="summary-tab" data-tab="summary-panel">Order Summary</button>
+        <button role="tab" aria-selected="false" aria-controls="history-panel" id="history-tab" data-tab="history-panel" tabindex="-1">Order History</button>
+        <button role="tab" aria-selected="false" aria-controls="proofs-panel" id="proofs-tab" data-tab="proofs-panel" tabindex="-1">Proof Gallery</button>
+        <button role="tab" aria-selected="false" aria-controls="branches-panel" id="branches-tab" data-tab="branches-panel" tabindex="-1">Branch Directory</button>
+        <button role="tab" aria-selected="false" aria-controls="collection-panel" id="collection-tab" data-tab="collection-panel" tabindex="-1">Collection Request</button>
+      </div>
+
+      <section class="tab-panel" role="tabpanel" id="summary-panel" aria-labelledby="summary-tab">
+        <h2>Order Summary</h2>
+        <table class="record-table"><tbody>
+          <tr><th>Customer</th><td data-config="clientName">Grace Holloway</td><th>Order number</th><td data-config="orderNumber">771042</td></tr>
+          <tr><th>Intake date</th><td data-config="originalOrderDate">March 15, 2011</td><th>Service</th><td>Four-pose identification portrait set</td></tr>
+          <tr><th>Final proof</th><td>Proof 04</td><th>Negative retention</th><td>Requested</td></tr>
+          <tr><th>Paper originals</th><td>Retained</td><th>Pickup signature</th><td>Unavailable</td></tr>
+          <tr><th>Processing clerk</th><td>H.K.</td><th>Archive box</th><td>Withheld until branch verification</td></tr>
+          <tr><th>Current requester</th><td data-config="currentRequester">S. Vale</td><th>Record condition</th><td>Partially migrated</td></tr>
+        </tbody></table>
+        <p class="migration-note">One or more fields were imported from a handwritten source. Verify the accepted proof before confirming a collection branch.</p>
+      </section>
+
+      <section class="tab-panel" role="tabpanel" id="history-panel" aria-labelledby="history-tab" hidden>
+        <h2>Order History</h2>
+        <ol class="history-log">
+          <li><time>03/15/2011 — 2:08 p.m.</time><span>Order opened at Kessler Photo &amp; Copy.<br>Processing clerk: H.K.</span></li>
+          <li><time>03/15/2011 — 2:47 p.m.</time><span>Portrait proofs 01 through 04 captured.</span></li>
+          <li><time>03/15/2011 — 3:02 p.m.</time><span>Proof 04 marked <b>ACCEPTED</b>.</span></li>
+          <li><time>03/15/2011 — 4:11 p.m.</time><span>Original negatives forwarded to the processing laboratory assigned to the accepted proof.</span></li>
+          <li><time>03/16/2011 — 9:30 a.m.</time><span>Order closed.<br>Client requested permanent negative retention.</span></li>
+          <li><time>TODAY — 2:13 a.m.</time><span>Legacy archive accessed.<br>Requester identification: S. Vale.</span></li>
+          <li><time>TODAY — 2:19 a.m.</time><span>Original negatives and associated paper record requested for physical collection.</span></li>
+          <li><time>TODAY — 2:26 a.m.</time><span>Collection request paused.<br>Final branch confirmation required.</span></li>
+        </ol>
+        <div class="archive-rule"><b>Pre-2012 Retention Rule</b><p>For records processed before 2012, retained originals must be collected from the branch corresponding to the laboratory number stamped on the reverse of the accepted proof.</p><p><strong>Only one branch confirmation attempt is permitted. A branch mismatch will notify the requesting party.</strong></p></div>
+      </section>
+
+      <section class="tab-panel" role="tabpanel" id="proofs-panel" aria-labelledby="proofs-tab" hidden>
+        <h2>Portrait Proof Gallery</h2><p class="section-help">Select a proof to open the original scan and processing notes.</p>
+        <div class="proof-grid" id="proof-grid">
+          <button class="proof-card" data-proof="1"><img src="assets/portraits/proof-01.svg" alt="Proof 01, portrait with gray background"><span><b>Proof 01</b><i class="rejected">REJECTED</i><small>Eyes closed · 2:47 p.m.</small></span></button>
+          <button class="proof-card" data-proof="2"><img src="assets/portraits/proof-02.svg" alt="Proof 02, portrait with off-white background"><span><b>Proof 02</b><i class="rejected">REJECTED</i><small>Lens glare · 2:51 p.m.</small></span></button>
+          <button class="proof-card" data-proof="3"><img src="assets/portraits/proof-03.svg" alt="Proof 03, portrait with muted red background"><span><b>Proof 03</b><i class="rejected">REJECTED</i><small>Incorrect crop · 2:56 p.m.</small></span></button>
+          <button class="proof-card accepted-card" data-proof="4"><img src="assets/portraits/proof-04-blue.svg" alt="Proof 04, portrait with blue background"><span><b>Proof 04</b><i class="accepted">✓ ACCEPTED</i><small>3:02 p.m.</small></span></button>
+        </div>
+        <noscript><p class="error-box">Proof enlargement requires JavaScript. The accepted record is Proof 04, blue background. Its reverse processing stamp reads LAB 24.</p></noscript>
+      </section>
+
+      <section class="tab-panel" role="tabpanel" id="branches-panel" aria-labelledby="branches-tab" hidden>
+        <h2>Archived Laboratory &amp; Branch Directory</h2>
+        <label for="branch-filter">Filter by laboratory number or branch name</label><input id="branch-filter" class="directory-search" type="search" autocomplete="off" placeholder="Example: 12 or Vespucci">
+        <div id="branch-list" class="branch-list"></div><p id="branch-empty" hidden>No matching archived locations.</p>
+      </section>
+
+      <section class="tab-panel" role="tabpanel" id="collection-panel" aria-labelledby="collection-tab" hidden>
+        <h2>Final Collection Branch Confirmation</h2><div id="collection-content"></div>
+      </section>
+    </main>
+    <footer class="archive-footer">KPC Archive Services 3.1 · Customer record view · No automatic recovery available</footer>
+  </div>
+
+  <dialog id="proof-dialog" class="proof-dialog" aria-labelledby="proof-title">
+    <div class="dialog-titlebar"><h2 id="proof-title">Portrait Proof</h2><button type="button" id="close-proof" aria-label="Close proof viewer">×</button></div><div id="proof-viewer"></div>
+  </dialog>
+  <dialog id="confirm-dialog" class="confirm-dialog"><form method="dialog"><h2>Confirm final branch assignment?</h2><p>This action cannot be reversed through the legacy archive.</p><div class="dialog-actions"><button value="cancel" class="bevel-button">Cancel</button><button value="confirm" class="danger-button">Confirm Branch</button></div></form></dialog>
+  <script src="js/mission-config.js"></script><script src="js/site.js?v=2"></script><script src="js/order.js?v=2"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Archive Operator Utility</title><link rel="icon" href="assets/camera-icon.svg" type="image/svg+xml"><link rel="stylesheet" href="css/main.css"><link rel="stylesheet" href="css/archive.css"></head>
+<body class="archive-body operator-page"><main class="operator-shell">
+  <header class="archive-brand"><img src="assets/logo.svg" alt="Kessler Photo and Copy"><div><h1>Archive Operator Utility</h1><p>Local browser maintenance console</p></div></header>
+  <section id="operator-login"><form id="operator-form" class="legacy-form"><fieldset><legend>Operator access</legend><label for="operator-pin">Operator PIN</label><input id="operator-pin" type="password" inputmode="numeric" maxlength="4" required><button class="bevel-button">Open Utility</button></fieldset><div id="operator-error" class="form-message" role="alert"></div></form><p><a href="index.html">Return to public homepage</a></p></section>
+  <section id="operator-tools" hidden>
+    <div class="operator-note"><b>Browser-local utility</b><p>Changes made here affect only this browser and device. This page is a convenience control, not secure authentication.</p></div>
+    <h2>Current mission state</h2><pre id="state-view"></pre>
+    <div class="operator-grid">
+      <section><h3>Mission controls</h3><button data-action="reset-all">Reset entire mission</button><button data-action="reset-branch">Reset branch attempt</button><button data-action="discover-proof">Mark blue proof discovered</button><button data-action="clear-session">Clear authenticated session</button></section>
+      <section><h3>Result previews</h3><button data-action="preview-correct">Preview correct result</button><button data-action="preview-wrong">Preview compromised result</button></section>
+      <section><h3>Copy to clipboard</h3><button data-copy="credentials">Copy player credentials</button><button data-copy="first-line">Copy Harvey's first follow-up line</button><button data-copy="blue-four">Copy BLUE FOUR response</button></section>
+      <section><h3>Printable props</h3><a class="bevel-button" href="printable/envelope-label.html" target="_blank">Open envelope label</a><a class="bevel-button" href="printable/collection-ticket.html" target="_blank">Open collection ticket</a><a class="bevel-button" href="index.html">Public homepage</a></section>
+    </div><p id="operator-message" role="status" aria-live="polite"></p>
+    <section id="result-preview" class="operator-preview" hidden><h2>Result screen preview</h2><iframe id="preview-frame" title="Collection result preview"></iframe></section>
+  </section>
+</main><script src="js/mission-config.js"></script><script src="js/site.js?v=2"></script><script src="js/operator.js?v=2"></script></body></html>
